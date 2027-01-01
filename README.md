@@ -1,5 +1,8 @@
 # Legacy Unbound Patcher
 
+> **Retired on January 1, 2027.** You don't need this program any more: the [NMS Patcher](https://nms.eq-emulator.com) does its job now. The steps are on the
+> [Legacy Unbound page](https://github.com/LegacyUnbound/legacy-unbound), with how to clear the old files if you used this one.
+
 A small Windows program for players of **Legacy Unbound** who use [Hailstone](https://github.com/projecthailstone/hailstone-client).
 It brings everything the server uses that a plain RoF2 client lacks, and keeps it up to date: spells, ability names, models, zones, sounds and maps.
 
